@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-17",
-  "previousDate": "2026-12-16",
+  "date": "2026-12-18",
+  "previousDate": "2026-12-17",
   "source": "GetMarketHistory",
   "basis": "Unadjusted · includes extended hours",
   "changes": {
-    "NVDA": 12.116,
-    "AMD": 11.7123,
-    "AVGO": 8.1506,
-    "MSFT": 4.1814,
-    "GOOGL": 5.2691,
-    "AMZN": 3.8127,
-    "IBM": 1.1804,
-    "PLTR": 6.4851
+    "NVDA": 2.4172,
+    "AMD": 1.1315,
+    "AVGO": 0.5938,
+    "MSFT": 3.0102,
+    "GOOGL": 0.9593,
+    "AMZN": 1.9606,
+    "IBM": 2.5658,
+    "PLTR": 4.904
   }
 }
